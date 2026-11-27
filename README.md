@@ -161,7 +161,7 @@ After detection, you see a summary:
   Disk device:   /dev/sdb1
   Filesystem:    ext4
   Mount point:   /mnt/pbs-datastore
-  PBS container: CT108 (pbs) — status: running
+  PBS container: CT<N> (pbs) — status: running
   Restart policy: if-was-running
 ═══════════════════════════════════════════════════════════════
   Proceed with installation? (y/N):
