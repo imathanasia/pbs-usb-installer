@@ -1,6 +1,6 @@
 <div align="center">
 
-![PBS Logo](screenshots/pbs-logo.svg)
+![PBS Logo](screenshots/pbs-logo.png)
 
 # PBS USB Auto-Mount Installer
 
@@ -145,7 +145,7 @@ sudo bash pbs-usb-installer.sh
 
 #### Step 1: Detection
 
-![Dry Run](screenshots/dry-run.svg)
+![Dry Run](screenshots/dry-run.png)
 
 The installer scans for USB disks, detects PBS containers, and shows you everything before making any changes.
 
