@@ -145,7 +145,38 @@ sudo bash pbs-usb-installer.sh
 
 #### Step 1: Detection
 
-![Dry Run](screenshots/dry-run.png)
+```
+═══════════════════════════════════════════════════════════════
+  PBS USB Auto-Mount Installer v1.0.0
+  Detecting configuration (no changes will be made yet)
+═══════════════════════════════════════════════════════════════
+
+ℹ  Step 1: Detect USB disks
+ℹ  Scanning for USB block devices with filesystem UUIDs...
+
+DEVICE               TYPE         FS           SIZE       UUID
+/dev/sdb1            part         ext4         3.6T       a1b2c3d4-e5f6-7890-abcd-ef1234567890
+
+✓  Selected disk: /dev/sdb1 (UUID: a1b2c3d4-..., FS: ext4)
+
+ℹ  Step 2: Detect PBS container
+  PBS candidate: CT<N> (pbs) — status: running
+✓  Verified: proxmox-backup-proxy found in CT<N>
+
+ℹ  Step 3: Mount point
+✓  Mount point: /mnt/pbs-datastore
+
+ℹ  Step 4: Container restart policy
+✓  Policy: if-was-running
+
+═══════════════════════════════════════════════════════════════
+  Configuration Summary
+═══════════════════════════════════════════════════════════════
+  Disk UUID: a1b2c3d4-e5f6-7890-abcd-ef1234567890
+  PBS container: CT<N>  |  Policy: if-was-running
+═══════════════════════════════════════════════════════════════
+  Proceed with installation? (y/N): [DRY-RUN — no changes made]
+```
 
 The installer scans for USB disks, detects PBS containers, and shows you everything before making any changes.
 
