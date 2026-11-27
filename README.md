@@ -119,7 +119,7 @@ You have two USB drives with the same filesystem label but different UUIDs. You 
 
 ```bash
 # 1. Download the installer
-curl -sSL https://raw.githubusercontent.com/<user>/pbs-usb-installer/main/pbs-usb-installer.sh -o pbs-usb-installer.sh
+curl -sSL https://raw.githubusercontent.com/imathanasia/pbs-usb-installer/main/pbs-usb-installer.sh -o pbs-usb-installer.sh
 
 # 2. Make it executable
 chmod +x pbs-usb-installer.sh
@@ -161,7 +161,7 @@ After detection, you see a summary:
   Disk device:   /dev/sdb1
   Filesystem:    ext4
   Mount point:   /mnt/pbs-datastore
-  PBS container: CT<N> (pbs) — status: running
+  PBS container: CT&lt;N&gt; (pbs) — status: running
   Restart policy: if-was-running
 ═══════════════════════════════════════════════════════════════
   Proceed with installation? (y/N):
